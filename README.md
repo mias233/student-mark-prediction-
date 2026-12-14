@@ -1,6 +1,6 @@
 # Student Pass Predictor
 
-A lightweight AI prediction application that predicts whether a student is likely to pass based on study hours, exposed via a FastAPI backend, a Streamlit web interface, and a Docker container.
+A lightweight AI prediction application that predicts whether a student is likely to pass based on study hours (`>= 5`: `Pass`, `> 1` and `< 5`: `Needs Improvement`, `<= 1`: `Probability of Failing`), exposed via a FastAPI backend, a Streamlit web interface, and a Docker container.
 
 ## Project Structure
 
